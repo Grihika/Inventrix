@@ -243,3 +243,7 @@ dist/
 
 # IDE
 .vscode/
+.venv/
+.env
+.env.*
+!.env.example
