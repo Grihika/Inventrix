@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Allow sample environment configuration
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Testing
+.pytest_cache/
+
+# IDE
+.vscode/
